@@ -2,6 +2,12 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.venv/
+data/
+checkpoints/
+wandb/
+*.pt
+*.bin
 
 # C extensions
 *.so
